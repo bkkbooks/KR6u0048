@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6u0048_000.yaml, hash: 'sha256:2fb60de940237937a590206f1696f4eca3a7c8823c3de80b2b91487dedc7a12c'}
-  - {seq: 1, filename: KR6u0048_001.yaml, hash: 'sha256:12bc21c28d375547230b65fcd0583e96bc88f17c64534f565dd7da4d7b1b2c4e'}
+  - {seq: 1, filename: KR6u0048_001.yaml, hash: 'sha256:38d197914f5def809f5c255f90be182af67809ddb8d6e8d9725eed07eab64538'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0048_001.markers.yaml, hash: 'sha256:4631bd9e28731ddc06ac5906f215d8c75c119702fe819a6eeaec2310e624dd7b'}
+  - {seq: 0, role: markers, filename: assets/KR6u0048_000.markers.yaml, hash: 'sha256:e0837d37c6f90286d8250a876e6641cfe2ae51aee857160efce7edbb71625f57'}
+  - {seq: 1, role: markers, filename: assets/KR6u0048_001.markers.yaml, hash: 'sha256:caf504d8c49d882948e2a654ecc26a0a994542c18593986024c209a2693cac86'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 佛說無常三啟經
   type: juan
   level: 1
-hash: sha256:4063a0d996bdd5123422e18b727ea26f286fe3cf2fc2e8856ff8a20ed4aefa1f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:57527d9cdbbc8ae8a9976aab6cacbaab8e128eec8cdb88c9b1daa596ef6b94c3
 editions:
 - short: T
